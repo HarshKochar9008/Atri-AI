@@ -45,3 +45,4 @@ app.*.map.json
 **/node_modules/
 kundli-proxy/.env
 kundli-proxy/.env.*
+config.bat
